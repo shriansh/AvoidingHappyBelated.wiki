@@ -2,12 +2,6 @@
 
 > **The anti-calendar for people who care (but sometimes forget)**
 
-[![iOS](https://img.shields.io/badge/iOS-15.0+-blue.svg)](https://www.apple.com/ios/)
-[![Swift](https://img.shields.io/badge/Swift-5.9+-orange.svg)](https://swift.org/)
-[![SwiftUI](https://img.shields.io/badge/SwiftUI-4.0+-green.svg)](https://developer.apple.com/xcode/swiftui/)
-[![CloudKit](https://img.shields.io/badge/CloudKit-Enabled-purple.svg)](https://developer.apple.com/icloud/cloudkit/)
-
----
 
 ## 📖 Table of Contents
 
